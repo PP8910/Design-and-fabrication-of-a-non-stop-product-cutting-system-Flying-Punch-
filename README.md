@@ -53,7 +53,8 @@ Thay vì sử dụng hàm Cam điện tử (ECAM) tích hợp sẵn trong các D
 *   Được hội đồng bảo vệ đánh giá xuất sắc với số điểm **9.0 (Điểm A)**, minh chứng cho kỹ năng lập trình PLC nâng cao và tích hợp hệ thống phần cứng.
 
 <img width="1565" height="852" alt="image" src="https://github.com/user-attachments/assets/30d229a6-6b65-4c15-9792-444dcd98b224" />
-<img width="1230" height="738" alt="image" src="https://github.com/user-attachments/assets/9be71f90-81b0-48d9-b619-9b2c9c33bb0e" />
+<img width="838" height="551" alt="image" src="https://github.com/user-attachments/assets/543caba5-23ef-406a-822d-7bd01dbc7fda" />
+
 <img width="622" height="665" alt="image" src="https://github.com/user-attachments/assets/c8a9304e-65b0-41b6-9b53-620d75605928" />
 <img width="1135" height="873" alt="image" src="https://github.com/user-attachments/assets/6a36735e-96eb-4d1f-91f0-f1e77ef5efad" />
 
